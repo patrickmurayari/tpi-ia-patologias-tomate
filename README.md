@@ -13,7 +13,7 @@ Trabajo Práctico Integrador — **Inteligencia Artificial: "De una situación r
 ## 1. Problema y Datos
 
 ### Situación y Propósito
-En la producción hortícola periurbana bonaerense (e.g., cinturones productivos de las cuencas de Luján y La Plata), la detección tardía de enfermedades foliares en cultivos de tomate (*Solanum lycopersicum*) provoca pérdidas severas de rendimiento o induce a la aplicación preventiva indiscriminada de agroquímicos de amplio espectro. Esta práctica incrementa los costos operativos del pequeño y mediano productor, degrada los suelos y contamina napas freáticas.
+En la producción hortícola periurbana bonaerense (p. ej., cinturones productivos de las cuencas de Luján y La Plata), la detección tardía de enfermedades foliares en cultivos de tomate (*Solanum lycopersicum*) provoca pérdidas severas de rendimiento o induce a la aplicación preventiva indiscriminada de agroquímicos de amplio espectro. Esta práctica incrementa los costos operativos del pequeño y mediano productor, degrada los suelos y contamina napas freáticas.
 
 Este proyecto desarrolla una **prueba de concepto reproducible** basada en visión por computadora que clasifica fotografías de hojas de tomate en **10 categorías** (9 afecciones fitopatológicas frecuentes y un grupo de control sano). El objetivo es brindar un triaje temprano que permita aplicar tratamientos focalizados según el agente causal (hongo, bacteria o virus) y evitar intervenciones químicas sobre plantas sanas.
 
